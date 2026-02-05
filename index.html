@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com"
+        integrity="sha512-ieLwCK+x4T+4NlTz6A4v9v8z2wW+QzT+z7r+v7i5FwR+W+6t+Z+7+9+Q+7+9+Q==" crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <div class="logo">Uber</div>
+                <div class="list">
+                    <li>Ride</li>
+                    <li>Drive</li>
+                    <li>Business</li>
+                    <li>About</li>
+                </div>
+            </ul>
+
+            <ul>
+                <div class="list">
+                    <li>EN</li>
+                    <li>Help</li>
+                </div>
+                <li>Log in</li>
+                <li class="btn1">Sign up</li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="second-nav">
+        <ul>
+            <div class="logo">Ride</div>
+        </ul>
+
+        <ul>
+            <div class="list">
+                <li>Request a ride</li>
+                <li>Reserve a ride</li>
+                <li>See prices</li>
+                <li>Explore ride options</li>
+                <li>Airport rides</li>
+            </div>
+        </ul>
+    </div>
+
+
+    <main>
+        <section class="hero">
+            <div class="left">
+                <div class="location">
+                    <span>Bhopal, IN</span>
+                    <a class="anchor" href="">Change City</a>
+                </div>
+                <h1>Request a ride for now or later</h1>
+                <p><span>Up to 50% off your first 5 Uber rides.</span> T&Cs apply.* *Valid within 15 days of signup.</p>
+                <div class="pickup">
+                    <div class="drop">Pickup now </div>
+                    <div class="pickup-location">
+                        <div class="circle">
+                            <div></div>
+                        </div>
+                        <input placeholder="Pickup Location">
+                    </div>
+                    <div class="dropoff-location">
+                        <div class="square">
+                            <div></div>
+                        </div>
+                        <input type="text" placeholder="Dropoff Location">
+                    </div>
+                    <div class="btns">
+                        <button class="btn2">See prices</button>
+                        <button class="btn3">Schedule for later</button>
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <img src="/assets/uber-hero.webp" alt="">
+            </div>
+        </section>
+
+        <section class="suggestion">
+            <h1>Suggestions</h1>
+            <div class="container">
+                <div class="box">
+                    <div class="left">
+                        <h3 class="topic">Ride</h3>
+                        <p>Go anywhere in Uber. Request a ride, hope in and go.</p>
+                        <button class="btn1">Details</button>
+                    </div>
+                    <div>
+                        <img src="/assets/ride.png" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <h3 class="topic">Reserve</h3>
+                        <p>Reserve your ride in advance so you can relax on the day of your trip.</p>
+                        <button class="btn1">Details</button>
+                    </div>
+                    <div>
+                        <img src="/assets/reserve_clock.png" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <h3 class="topic">Intercity</h3>
+                        <p>Get convinient, affordable outstation cabs anytime.</p>
+                        <button class="btn1">Details</button>
+                    </div>
+                    <div>
+                        <img src="/assets/intercity.png" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <h3 class="topic">Courier</h3>
+                        <p>Uber makes same day item delivery easier than ever.</p>
+                        <button class="btn1">Details</button>
+                    </div>
+                    <div>
+                        <img src="/assets/Courier.png" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <h3 class="topic">Rentals</h3>
+                        <p>Request a trip for a block of time and make multiple stops.</p>
+                        <button class="btn1">Details</button>
+                    </div>
+                    <div>
+                        <img src="/assets/Hourly2021.png" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <h3 class="topic">Bike</h3>
+                        <p>Get affordable motorbike rides in minutes at your doorstep.</p>
+                        <button class="btn1">Details</button>
+                    </div>
+                    <div>
+                        <img src="/assets/Uber_Moto_India1.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan">
+            <h1>Plan or later</h1>
+            <div class="reserve_container">
+                <div class="uber-reserve">
+                    <div class="left-reserve">
+                        <h1>Get your ride right with Uber Reserve</h1>
+                        <p>Choose date and time</p>
+                        <div class="date-time">
+                            <span>
+                                <label for="date">Date</label>
+                                <input type="date" name="date" id="">
+                            </span>
+                            <span>
+                                <label for="time">Time</label>
+                                <input type="time" name="time" id="">
+                            </span>
+                        </div>
+                        <button class="btn2">Next</button>
+                    </div>
+                    <div class="right-reserve">
+                        <img src="assets/plan_watch.png" alt="">
+                    </div>
+                </div>
+                <div class="benefits">
+                    <h3>Benefits</h3>
+                    <div class="benefits-content">
+                        <div>
+                            <img src="assets/calender.svg" alt="">
+                            <p>Choose your exact pickup time up to 90 days in advance.</p>
+                        </div>
+                        <div>
+                            <img src="assets/clock.svg" alt="">
+                            <p>Extra wait time included to meet your ride.</p>
+                        </div>
+                        <div>
+                            <img src="assets/card.svg" alt="">
+                            <p>Cancel at no charge up to 60 minutes in advance.</p>
+                        </div>
+                    </div>
+                    <a class="anchor" href="">See terms</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="friends">
+            <div class="friends-container">
+                <div class="left-friends">
+                    <img src="assets/pickup_order.webp" alt="">
+                </div>
+                <div class="right-friends">
+                    <h1>Ride with friends seamlessly</h1>
+                    <p>Riding with friends just got easier: set up a group ride in the Uber app, invite your friends,
+                        and arrive at your destination. Friends who ride together save together.</p>
+                    <a class="anchor" href="">Learn more</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="features">
+                <h1>Use the Uber app to help you travel your way</h1>
+                <div class="features-container">
+                    <div class="boxes">
+                        <img src="assets/ride_options.webp" alt="">
+                        <div>
+                            <p>Ride options</p>
+                            <p>There’s more than one way to move with Uber, no matter where you are or where you’re
+                                headed next.</p>
+                            <button class="btn2">Search ride options</button>
+                        </div>
+                    </div>
+                    <div class="boxes">
+                        <img src="assets/airports_options.webp" alt="">
+                        <div>
+                            <p>700+ airports</p>
+                            <p>You can request a ride to and from most major airports. Schedule a ride to the airport
+                                for one less thing to worry about.</p>
+                            <button class="btn2">Search airports</button>
+                        </div>
+                    </div>
+                    <div class="boxes">
+                        <img src="assets/cities_options.webp" alt="">
+                        <div>
+                            <p>15000+ cities</p>
+                            <p>The app is available in thousands of cities worldwide, so you can request a ride even
+                                when you’re far from home.</p>
+                            <button class="btn2">Search cities</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="business">
+        <div class="left-business">
+            <h1>Looking for business solutions?</h1>
+            <p>Get information about how companies leverage <a href=""> Uber for Business:</a> </p>
+            <ul>
+                <a href="">
+                    <li>Business travel</li>
+                </a>
+                <a href="">
+                    <li>Courtesy rides</li>
+                </a>
+                <a href="">
+                    <li>Meal programs</li>
+                </a>
+                <a href="">
+                    <li>Item delivery</li>
+                </a>
+            </ul>
+            <div>
+                <button>Get Started</button>
+                <a href="">Check out our solutions</a>
+            </div>
+        </div>
+        <div class="right-business">
+            <img src="assets/business.webp" alt="">
+        </div>
+    </div>
+
+    <main>
+        <section class="faq">
+            <div>
+                <h1>Frequently asked questions</h1>
+
+                <div class="que-container">
+                    <div class="que">
+                        <p>Can I have a lost item delivered to me?</p>
+                        <img src="assets/down-arrow.svg" alt="">
+                    </div>
+                    <div class="seperation"></div>
+                    <div class="que">
+                        <p>Can I rent a car using Uber?</p>
+                        <img src="assets/down-arrow.svg" alt="">
+                    </div>
+                    <div class="seperation"></div>
+                    <div class="que">
+                        <p>Can I request a ride that picks up friends in different locations?</p>
+                        <img src="assets/down-arrow.svg" alt="">
+                    </div>
+                    <div class="seperation"></div>
+                    <div class="que">
+                        <p>Can I request a taxi on Uber?</p>
+                        <img src="assets/down-arrow.svg" alt="">
+                    </div>
+                    <div class="seperation"></div>
+                    <div class="que">
+                        <p>Is there an Uber ride option for 5 people?</p>
+                        <img src="assets/down-arrow.svg" alt="">
+                    </div>
+                    <div class="seperation"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="promotion">
+            <div>
+                <p>*Join the millions of riders who trust Uber for their everyday travel needs. Get doorstep pickup and
+                    dropoff to your chosen destination at the tap of a button. Select from a wide range of affordable
+                    options, such as Uber Auto, Uber Moto, and Cabs.</p>
+                <p>Limited-period offer- Discount on first 5 trips (cab or moto) completed within 15 days of signing up.
+                    The offer is valid only for first-time users only. The promotion shall apply automatically to
+                    eligible rides. Download the Uber app now to request your first ride.</p>
+                <p>Discounts applicable - (i) For cab rides- 25% discount (maximum discount of INR 75 per ride) (ii) For
+                    moto rides- 50% discount (maximum discount of INR 50 per ride)</p>
+                <p>This offer cannot be combined with any other offers or promo codes.</p>
+                <p>The offer is non-transferrable and limited to one per user/account.</p>
+                <p>Uber reserves the right to alter, suspend or withdraw the promotion offer in the future in its sole
+                    discretion without any prior notice. Terms and conditions apply.</p>
+            </div>
+            <div>
+                <p>Certain requirements and features vary by country, region, and city.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p class="footer-heading">Uber</p>
+            <p>Visit Help Center</p>
+            
+            <div class="grid">
+                <div class="footer-heading">Company</div>
+                <div class="footer-heading">Products</div>
+                <div class="footer-heading">Global Citizenship</div>
+                <div class="footer-heading">Travel</div>
+                <div class="footer-box">About us</div>
+                <div class="footer-box">Ride</div>
+                <div class="footer-box">Safety</div>
+                <div class="footer-box">Reserve</div>
+                <div class="footer-box">Out offerings</div>
+                <div class="footer-box">Drive</div>
+                <div class="footer-box" id="sustainability">Sustainability</div>
+                <div class="footer-box">Airports</div>
+                <div class="footer-box">News room</div>
+                <div class="footer-box">Eat</div>
+                <div class="footer-box" id="cities">Cities</div>
+                <div class="footer-box">Investers</div>
+                <div class="footer-box">Uber for Business</div>
+                <div class="footer-box">Blog</div>
+                <div class="footer-box">Uber for freight</div>
+                <div class="footer-box">Career</div>
+                <div class="footer-box">Gift cards</div>
+                <div class="footer-box">Uber one</div>
+                <div class="footer-box">Uber health</div>
+            </div>
+
+            <div class="media-links">
+                <div>
+                    <img src="assets/linkedin.svg" alt="">
+                    <img src="assets/youtube.svg" alt="">
+                    <img src="assets/instagram.svg" alt="">
+                    <img src="assets/x.svg" alt="">
+                </div>
+                <div>
+                    <img src="assets/globe.svg" alt="">
+                    <p>English</p>
+                    <img src="assets/location.svg" alt="">
+                    <p>Vadodara</p>
+                </div>
+            </div>
+
+            <div>
+                <img height="40" src="assets/googleplay.svg" alt="">
+                <img height="40" src="assets/applestore.svg" alt="">
+            </div>
+            <div class="last-line">
+                <p>© 2026 Uber Technologies Inc.</p>
+                <div>
+                    <a href="">Privacy</a>
+                    <a href="">Accessibility</a>
+                    <a href="">Terms</a>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+</body>
+
+</html>
